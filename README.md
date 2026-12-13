@@ -1,132 +1,54 @@
-<h1 align="center">Hi 👋, I'm Jean Marcelo Mira Junior</h1>
-<h3 align="center">Mechatronics Engineer | Full Stack Developer | Industry 4.0 & Automation Specialist</h3>
+<div align="center">
 
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=2E9EF7&center=true&vCenter=true&width=435&lines=Full+Stack+Developer;Automation+Engineer;Master's+in+Electronic+Systems;Python+%7C+React+%7C+FastAPI;Industry+4.0+Solutions" alt="Typing SVG" />
-</p>
+# Hi, I'm Jean Mira 👋
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=jeanmira&label=Profile%20views&color=0e75b6&style=flat" alt="jeanmira" />
-  <img src="https://img.shields.io/github/followers/jeanmira?label=Followers&style=social" alt="followers" />
-</p>
+**AI & Test Automation Engineer · Multi-agent LLMs · RAG · Python**
 
----
+I build AI systems that make software testing faster and smarter, from multi-agent LLM pipelines to RAG assistants for engineering teams.
 
-### 👨‍💻 About Me
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-jeanmmjr-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jeanmmjr)
+[![Email](https://img.shields.io/badge/Email-jeandemira%40gmail.com-D14836?logo=gmail&logoColor=white)](mailto:jeandemira@gmail.com)
+[![Lattes](https://img.shields.io/badge/Lattes-CNPq-2E7D32)](http://lattes.cnpq.br/3087185823166260)
 
-- 🔭 Currently working as **Software Developer & Engineering Analyst** at **Accenture**
-- 🎓 **Master's Degree** in Electronic Systems Engineering - **UFSC** (Focus: Embedded Systems & LLMs for Software Testing)
-- 🏭 Specialized in **Industry 4.0**, **Industrial Automation** and **IoT Integration**
-- 💼 Experience with **PLCs**, cameras, readers, and printers integration
-- 🐧 Linux enthusiast (CentOS, Ubuntu)
-- 🚀 Building responsive web applications with **Python**, **React**, **FastAPI**
-- 💾 Database expert: **PostgreSQL**, **SQLAlchemy**
-- 📫 Reach me at **jeandemira@gmail.com**
-- 🌍 Languages: **Portuguese** (Native), **English** (Professional)
+</div>
 
 ---
 
-### 🛠️ Tech Stack
+### 🚀 What I do
 
-#### Languages
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+- 🤖 **Lead AI initiatives across multiple teams** at Pixida, applying LLMs to automated testing in the automotive industry
+- 🧪 Build **multi-agent LLM pipelines** that generate and evaluate test cases for embedded systems
+- 📚 Create **RAG assistants** that answer questions from technical documentation
+- 🧑‍🏫 Train engineers on AI tooling: Copilot, MCP and prompt engineering
+- 🎓 **MSc in Electronic Systems Engineering at UFSC**, researching multi-agent LLMs for automated test generation
 
-#### Frontend
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+### 🌟 Featured projects
 
-#### Backend & Databases
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-07405E?style=for-the-badge&logo=sqlite&logoColor=white)
+| Project | What it is |
+| --- | --- |
+| ⚡ [**Caiu a Luz**](https://github.com/jeanmira/caiualuz) | Interactive map of power outages in Paraná, Brazil, built on open data from ANEEL and INMET |
+| 🚗 [**Automotive RAG Assistant**](https://github.com/jeanmira/automotive-rag-assistant) | Retrieval-augmented assistant for automotive engineering documents |
 
-#### DevOps & Tools
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![Nginx](https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&logo=node.js&logoColor=white)
+### 🛠️ Tech stack
 
-#### Embedded Systems & IoT
-![Arduino](https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=arduino&logoColor=white)
+**AI & LLMs:** LangGraph · LangChain · LlamaIndex · Ollama · Qdrant · ChromaDB
+**Backend & data:** Python · FastAPI · PostgreSQL · SQLAlchemy · pandas
+**Testing & automotive:** ecu.test · Appium · pytest
+**Infra:** Docker · GitHub Actions · Linux
 
-#### Methodologies
-![Scrum](https://img.shields.io/badge/Scrum-6DB33F?style=for-the-badge&logo=scrumalliance&logoColor=white)
+[![Tech](https://skillicons.dev/icons?i=python,fastapi,postgres,docker,githubactions,linux,react,ts)](https://skillicons.dev)
 
----
+### 🧭 Background
 
-### 💼 Professional Highlights
-
-```python
-class JeanMira:
-    def __init__(self):
-        self.role = "Software Developer & Engineering Analyst"
-        self.company = "Accenture"
-        self.education = {
-            "masters": "Electronic Systems Engineering - UFSC",
-            "bachelors": "Mechatronics Engineering",
-            "technical": ["Mechatronics - SENAI", "Mechanical Adjustment - SENAI"]
-        }
-        self.expertise = [
-            "Full Stack Development",
-            "Industry 4.0 Solutions",
-            "Industrial Automation",
-            "PLC Integration",
-            "Database Migration",
-            "Embedded Systems",
-            "LLMs for Software Testing"
-        ]
-        self.current_stack = {
-            "languages": ["Python", "JavaScript", "C/C++"],
-            "frontend": ["React", "HTML5", "CSS3"],
-            "backend": ["FastAPI", "SQLAlchemy"],
-            "databases": ["PostgreSQL", "SQLite"],
-            "systems": ["Linux (CentOS, Ubuntu)"],
-            "tools": ["Git", "Nginx", "Arduino"]
-        }
-
-    def say_hi(self):
-        print("Let's build innovative solutions with AI, automation, and software!")
-```
+- 🎓 BSc in **Mechatronics Engineering** (UFSC)
+- 💻 Full-stack developer at Accenture (2023 to 2025): Python, React, FastAPI
+- 🏭 Industry 4.0 and industrial automation: PLCs, vision systems and IoT integration
+- 🌍 Portuguese (native) · English (professional)
 
 ---
 
-### 📊 GitHub Stats
+<div align="center">
 
-<p align="center">
-  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=jeanmira&show_icons=true&theme=tokyonight&hide_border=true" />
-  <img width="48%" src="https://github-readme-streak-stats.herokuapp.com/?user=jeanmira&theme=tokyonight&hide_border=true" />
-</p>
+📍 Toledo, Paraná, Brazil · Open to talking about AI, testing and data projects
 
-<p align="center">
-  <img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs?username=jeanmira&show_icons=true&theme=tokyonight&layout=compact&hide_border=true" />
-</p>
-
----
-
-### 🏆 GitHub Trophies
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=jeanmira&theme=tokyonight&no-frame=true&no-bg=true&margin-w=4&row=1" />
-</p>
-
----
-
-### 🤝 Connect with Me
-
-<p align="center">
-  <a href="https://linkedin.com/in/jeanmmjr" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-  </a>
-  <a href="mailto:jeandemira@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
-  </a>
-</p>
-
----
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer"/>
-</p>
+</div>
